@@ -1,0 +1,121 @@
+/* pixel-voicelock | Copyright (c) 2026 Pixel Studio */
+
+:root {
+    --vl-bg: rgba(10, 12, 16, 0.62);
+    --vl-ring: #ff4d5a;
+    --vl-icon: #ff4d5a;
+    --vl-text: #f2f4f7;
+    --vl-subtext: rgba(242, 244, 247, 0.62);
+    --vl-pulse: rgba(255, 77, 90, 0.5);
+    --vl-unit: 1px;          /* set from JS: screen height / 1080 * scale */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: transparent;
+    font-family: 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+    pointer-events: none;
+}
+
+.vl {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: calc(6 * var(--vl-unit));
+    opacity: 0;
+    transform: scale(0.85);
+    transition: opacity 180ms ease, transform 220ms cubic-bezier(.2, .8, .2, 1);
+}
+
+.vl.is-on { opacity: 1; transform: none; }
+.vl.is-hidden { opacity: 0 !important; }
+.vl.is-rtl { direction: rtl; }
+.vl.from-left { flex-direction: row-reverse; }
+
+/* the badge: a small ring, same family as circular status HUDs */
+.vl-badge {
+    position: relative;
+    flex: 0 0 auto;
+    width: calc(var(--vl-size) * var(--vl-unit));
+    height: calc(var(--vl-size) * var(--vl-unit));
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--vl-bg);
+    box-shadow: inset 0 0 0 calc(2.5 * var(--vl-unit)) var(--vl-ring);
+}
+
+.vl-icon {
+    width: 46%;
+    height: 46%;
+    position: relative;
+    z-index: 1;
+}
+
+.vl-mic { stroke: var(--vl-icon); stroke-width: 2; }
+.vl-strike { stroke: var(--vl-icon); stroke-width: 2.2; }
+/* a gap around the strike so it reads clearly over the mic */
+.vl-strike-gap { stroke: rgba(10, 12, 16, 0.95); stroke-width: 5; }
+
+.vl-ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    opacity: 0;
+}
+
+.vl.is-pulse .vl-ring { animation: vl-pulse 600ms ease-out; }
+.vl.is-pulse .vl-icon { animation: vl-tap 300ms ease-out; }
+
+@keyframes vl-pulse {
+    0%   { opacity: 1; box-shadow: 0 0 0 0 var(--vl-pulse); }
+    100% { opacity: 0; box-shadow: 0 0 0 calc(8 * var(--vl-unit)) rgba(0, 0, 0, 0); }
+}
+
+@keyframes vl-tap {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+/* optional text (Config.Hud.showText) */
+.vl-text {
+    max-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    opacity: 0;
+    padding: calc(4 * var(--vl-unit)) 0;
+    border-radius: calc(6 * var(--vl-unit));
+    background: var(--vl-bg);
+    transition: max-width 280ms cubic-bezier(.2, .8, .2, 1), opacity 180ms ease, padding 280ms ease;
+}
+
+.vl.has-text .vl-text {
+    max-width: calc(240 * var(--vl-unit));
+    opacity: 1;
+    padding: calc(4 * var(--vl-unit)) calc(8 * var(--vl-unit));
+}
+
+.vl-title {
+    color: var(--vl-text);
+    font-size: calc(12 * var(--vl-unit));
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.vl-sub {
+    color: var(--vl-subtext);
+    font-size: calc(10.5 * var(--vl-unit));
+    line-height: 1.25;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .vl, .vl-text { transition: none; }
+    .vl.is-pulse .vl-ring, .vl.is-pulse .vl-icon { animation: none; }
+}

@@ -1,0 +1,33 @@
+PIXEL VOICELOCK - LICENCE
+=========================
+
+Copyright (c) 2026 Pixel Studio. All rights reserved.
+
+Download:  https://github.com/PixelStudioHQ/pixel-voicelock
+Store:     https://pxdev.tebex.io
+Support:   https://discord.gg/R8vTax6Xdv
+
+pixel-voicelock is free. You get its source so you can read it, learn from it and change it
+for your own server. By downloading or running it you accept these terms.
+
+1. You may
+   - run it, edited or not, on any number of FiveM servers you own or run;
+   - change the code and the configuration for your own servers;
+   - fork this repository on GitHub. GitHub's own terms allow forks; a fork must keep this
+     licence file and the credits.
+
+2. You may not
+   - sell it or any part of it, put it behind a paywall, a Tebex package, a Patreon or any
+     other payment, or bundle it in paid server packs;
+   - re-upload it anywhere else (forums, Discord, file sites, script packs) as your own
+     release. To share it, share the GitHub link above;
+   - remove or change the Pixel Studio credits in the files or claim it as your own work.
+
+3. No warranty
+   It is provided "as is", without any warranty. Pixel Studio is not responsible for any
+   damage, data loss or downtime that comes from using it.
+
+4. Third parties
+   It is made for FiveM (Cfx.re) and works with QBCore, pma-voice and qb-ambulancejob, which
+   belong to their own authors. It is not made, endorsed or supported by Rockstar Games,
+   Take-Two Interactive or Cfx.re.

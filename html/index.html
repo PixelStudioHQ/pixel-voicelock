@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- pixel-voicelock | Copyright (c) 2026 Pixel Studio -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>pixel-voicelock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="vl" class="vl" aria-hidden="true">
+        <div class="vl-badge">
+            <span class="vl-ring"></span>
+            <svg class="vl-icon" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <rect class="vl-mic" x="9" y="2.5" width="6" height="11" rx="3"></rect>
+                <path class="vl-mic" d="M5.5 11a6.5 6.5 0 0 0 13 0"></path>
+                <path class="vl-mic" d="M12 17.5V21"></path>
+                <path class="vl-mic" d="M8.5 21h7"></path>
+                <path class="vl-strike-gap" d="M4 3.5l16 17"></path>
+                <path class="vl-strike" d="M4 3.5l16 17"></path>
+            </svg>
+        </div>
+        <div class="vl-text">
+            <div class="vl-title" id="vl-title"></div>
+            <div class="vl-sub" id="vl-sub"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
