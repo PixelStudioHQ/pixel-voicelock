@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-02)
+
+- New official Discord invite: https://discord.gg/H56VkFnpqe (in the licence, README, every file header and the server start line).
+
 ## 1.0.0 (2026-12-01)
 
 First public release.

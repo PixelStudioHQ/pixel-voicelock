@@ -1,4 +1,4 @@
--- pixel-voicelock | Copyright (c) 2026 Pixel Studio
+-- pixel-voicelock | Copyright (c) 2026 Pixel Studio | discord.gg/H56VkFnpqe
 -- The small badge next to the minimap. It never takes NUI focus.
 
 PxHud = {}

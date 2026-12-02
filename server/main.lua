@@ -1,4 +1,4 @@
--- pixel-voicelock | Copyright (c) 2026 Pixel Studio
+-- pixel-voicelock | Copyright (c) 2026 Pixel Studio | discord.gg/H56VkFnpqe
 -- The server decides who is locked. Clients only follow what it says.
 
 local QBCore = exports['qb-core']:GetCoreObject()
@@ -240,6 +240,8 @@ end)
 
 AddEventHandler('onResourceStart', function(resource)
     if resource ~= GetCurrentResourceName() then return end
+
+    print(('[pixel-voicelock] v%s by Pixel Studio · discord.gg/H56VkFnpqe'):format(GetResourceMetadata(resource, 'version', 0) or '?'))
 
     if Config.Mode ~= PxLogic.mode() then
         print(('[pixel-voicelock] Config.Mode "%s" is not valid, using on_downed'):format(tostring(Config.Mode)))

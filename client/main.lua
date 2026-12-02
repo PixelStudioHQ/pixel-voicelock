@@ -1,4 +1,4 @@
--- pixel-voicelock | Copyright (c) 2026 Pixel Studio
+-- pixel-voicelock | Copyright (c) 2026 Pixel Studio | discord.gg/H56VkFnpqe
 -- Follows the lock state the server sends and keeps the player quiet while it lasts.
 -- Nothing here runs while the player is unlocked.
 

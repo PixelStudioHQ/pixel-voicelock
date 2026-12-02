@@ -2,6 +2,7 @@
     pixel-voicelock
     Copyright (c) 2026 Pixel Studio. All rights reserved.
     Free to use on your own servers. See LICENSE.
+    Discord: https://discord.gg/H56VkFnpqe
 ]]
 
 Config = {}

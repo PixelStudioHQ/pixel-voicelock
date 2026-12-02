@@ -1,4 +1,4 @@
--- pixel-voicelock | Copyright (c) 2026 Pixel Studio
+-- pixel-voicelock | Copyright (c) 2026 Pixel Studio | discord.gg/H56VkFnpqe
 -- Turns the lock on and off through pma-voice.
 -- We never touch the mic mode, the radio channel or the volume the player picked,
 -- and on unlock we only undo what we changed ourselves.

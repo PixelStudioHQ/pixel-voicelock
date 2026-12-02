@@ -1,4 +1,4 @@
-// pixel-voicelock | Copyright (c) 2026 Pixel Studio
+// pixel-voicelock | Copyright (c) 2026 Pixel Studio | discord.gg/H56VkFnpqe
 
 (() => {
     const badge = document.getElementById('vl');

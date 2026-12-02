@@ -112,7 +112,7 @@ add_ace group.admin pixelvoicelock.admin allow
 
 ## Support
 
-Questions or bugs: open a ticket on the [Pixel Studio Discord](https://discord.gg/R8vTax6Xdv), or an issue here.
+Questions or bugs: open a ticket on the [Pixel Studio Discord](https://discord.gg/H56VkFnpqe), or an issue here.
 
 More from Pixel Studio: [pxdev.tebex.io](https://pxdev.tebex.io)
 

@@ -1,4 +1,4 @@
--- pixel-voicelock | Copyright (c) 2026 Pixel Studio
+-- pixel-voicelock | Copyright (c) 2026 Pixel Studio | discord.gg/H56VkFnpqe
 -- The lock rules. No natives in here, so the same code runs on both sides.
 
 PxLogic = {}
